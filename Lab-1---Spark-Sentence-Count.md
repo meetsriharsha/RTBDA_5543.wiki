@@ -10,4 +10,7 @@ The processing steps include segregating the text file into RDDs of sentences an
 
 Output: 
 
+![IntelliJ Output](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab1/SparkSentenceCount/Screenshots/IntelliJ_Output.png)
+
+![Output Files](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab1/SparkSentenceCount/Screenshots/FileOuputs.PNG)
  
