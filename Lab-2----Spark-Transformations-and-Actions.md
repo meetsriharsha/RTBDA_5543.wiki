@@ -17,4 +17,10 @@ The resulting dataset can be sorted by key values using the `sortByKey()` transf
 The results can be saved to a text file using the `saveAsTextFile()` method. The files will be created in hadoop file system manner.
 ### `collect()` and `foreach()` Actions:
 `collect()` returns the dataset as an array at the driver program. Using `foreach()` we can run a function on each element of the dataset. I've used these two action methods to display the final results to the console.
-## Output
+## Output:
+Map-Reduce Diagram:
+![Diagram](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab2/SparkTransformationAction/Screenshots/Lab2Diagram.png)
+IntelliJ Output
+![IntelliJOutput](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab2/SparkTransformationAction/Screenshots/IntelliJOutput.PNG)
+Input and Output Files:
+![Input and Output](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab2/SparkTransformationAction/Screenshots/FileOutput.png)
