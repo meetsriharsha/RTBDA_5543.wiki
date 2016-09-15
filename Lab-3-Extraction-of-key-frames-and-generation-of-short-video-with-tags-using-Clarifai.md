@@ -10,4 +10,9 @@ In the next step, we added these tags to the key frames and displayed as a short
 
 ###Workflow Diagram:
 
+![Workflow Diagram](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab3/MainFrameDetection/Screenshots/WorkflowDiagram.PNG)
+
 ###Output:
+Metadata of the video:
+
+![Video metadata in the output](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab3/MainFrameDetection/Screenshots/VideoMetadata.PNG)
