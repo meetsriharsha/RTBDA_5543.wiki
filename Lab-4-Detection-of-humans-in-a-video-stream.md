@@ -1,6 +1,6 @@
 #Welcome to the RTBDA_5543 wiki!
 
-09/20/2016
+09/21/2016
 
 In this lab exercise, we developed an application that is capable of tracking humans in the given video stream.
 
