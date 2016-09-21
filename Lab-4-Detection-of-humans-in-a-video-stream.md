@@ -10,5 +10,10 @@ The input video consists of people in different poses and the application will s
 
 [Human Detection - Panopto Video](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ccbffc2c-94fb-49a5-a66e-c858aaa98453)
 
-##Sample Output Screenshots
+##Sample Output Screenshots:
 
+![Human Detection](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab4/ObjectTracking/output/Screenshots/HT1.PNG)
+
+![Human Detection](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab4/ObjectTracking/output/Screenshots/HT2.PNG)
+
+![Human Detection](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab4/ObjectTracking/output/Screenshots/HT3.PNG)
