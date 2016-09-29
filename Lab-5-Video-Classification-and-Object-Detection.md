@@ -9,7 +9,7 @@ Snapshots:
 
 ![Confusion Matrix](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/ImageClassification/Screenshots/ConfusionMatrix.JPG)
 
-The above snapshot shows the confusion matrix where we have the values of 1 diagonally which is a very accurate model. 
+The above snapshot shows the confusion matrix. Usually confusion matrix is used to describe the performace of a classification model. In the above results, we have the diagonal value to be 1 which is a very accurate model. 
 
 ![](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/ImageClassification/Screenshots/OtherValues.JPG)
 
