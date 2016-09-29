@@ -29,4 +29,4 @@ Here is the second image classification. It is able to detect the person Rachel 
 
 Panopto Video Link: 
 
-[Object Detection using Feature Extraction and Matching](#Welcome to the RTBDA_5543 wiki!  09/21/2016)
+[Human Detection using Feature Extraction and Decision Tree](https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7d19d82b-e15b-4d04-807f-a8feffe74cd7)
