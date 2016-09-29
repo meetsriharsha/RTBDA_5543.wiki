@@ -6,10 +6,19 @@ We have extracted features out of the video. Apart from that, we have extracted 
 
 Snapshots:
 
+
 ![Confusion Matrix](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/ImageClassification/Screenshots/ConfusionMatrix.JPG)
+
+The above snapshot shows the confusion matrix where we have the values of 1 diagonally which is a very accurate model. 
 
 ![](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/ImageClassification/Screenshots/OtherValues.JPG)
 
+In the above snapshot, F-Measure, Precision, Recall has been calculated using the metrics class.
+
 ![](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/FeatureExtraction/Screenshots/PersonDetection_Johnny.JPG)
 
+Upon classification, we have found the person Johnny as per the training set.
+
 ![](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab5/FeatureExtraction/Screenshots/PersonDetection_Rachel.JPG)
+
+Here is the second image classification. It is able to detect the person Rachel as herself. But in this case, our model is considering the background of the first image and is detecting the second scene as two different images. 
