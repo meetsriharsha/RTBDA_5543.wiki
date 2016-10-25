@@ -11,18 +11,19 @@ Its a message broker which is helpful in the transfer of data from client to the
 MongoDB:
 A NoSQL database, that avoids traditional table-based relational database structure. It favors the format typed called BSON which is a dynamic schema unlike JSON.
 
-Output:
+##Output:
 
-Storm UI: 
+**Storm UI:** 
 
 ![Storm UI](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab7%20%26%208/Screenshots/StormUI.png)
-Storm Topology: 
+
+**Storm Topology:** 
 ![Storm Topology](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab7%20%26%208/Screenshots/StormTopology.png)
 
-Topology Visualization:
+**Topology Visualization:**
 
 ![Topology Visualization](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab7%20%26%208/Screenshots/StormTopologyVisualization.png)
 
-Demo:
+**Demo:**
 
 [Communication between Kafka and Storm](https://www.youtube.com/watch?v=raGfzovFE94&feature=youtu.be)
