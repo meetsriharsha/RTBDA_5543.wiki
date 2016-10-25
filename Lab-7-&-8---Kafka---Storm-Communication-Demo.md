@@ -23,3 +23,6 @@ Topology Visualization:
 
 ![Topology Visualization](https://github.com/meetsriharsha/RTBDA_5543/blob/master/Source/Lab7%20%26%208/Screenshots/StormTopologyVisualization.png)
 
+Demo:
+
+[Communication between Kafka and Storm](https://www.youtube.com/watch?v=raGfzovFE94&feature=youtu.be)
